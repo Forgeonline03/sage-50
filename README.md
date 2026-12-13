@@ -119,3 +119,4 @@ Yes, Sage 50 supports VAT schemes and digital submission for Making Tax Digital 
 Sage 50 is a commercial product of Sage Group plc. Product names, file formats, and menu paths referenced here belong to their respective owners and may change between releases.
 
 <!-- m:3e87819236 -->
+
